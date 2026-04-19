@@ -1,0 +1,4 @@
+interface:
+  display_name: "User Code Review"
+  short_description: "Review web code from a power user's perspective"
+  default_prompt: "Review the current web codebase as a heavy user and suggest product improvements, UX gaps, and priority opportunities."
